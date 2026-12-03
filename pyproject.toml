@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json-formatter"
+version = "1.0.0"
+description = "JSON pretty-print, minify and validate CLI"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jalal Khan" }]
+requires-python = ">=3.9"
+
+[project.scripts]
+json-formatter = "json_formatter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["json_formatter*"]
